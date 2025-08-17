@@ -1,0 +1,11 @@
+backend/.env
+!backend/.env.example
+
+
+backend/node_modules/
+FashionApp/node_modules/
+
+
+
+FashionApp/.expo/
+FashionApp/.expo-shared/
